@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+wallet.json
+.env
+*.key
+id.json
+
+npm-debug.log

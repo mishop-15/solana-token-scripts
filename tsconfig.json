@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "moduleResolution": "nodenext", // <--- Explicitly match module
+    "target": "esnext",
+    
+    // OUTPUTS
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // STRICTNESS
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    
+    // LIBRARIES (Important for Solana)
+    "lib": ["esnext", "dom"], 
+
+    // COMPATIBILITY
+    "verbatimModuleSyntax": false, // <--- Set to false to stop the import errors
+    "skipLibCheck": true,
+    "esModuleInterop": true // <--- Helps CommonJS/ESM mix work smoother
+  },
+  "ts-node": {
+    "esm": true // <--- THIS FIXES THE "Unknown file extension" ERROR
+  }
+}
